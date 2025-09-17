@@ -6,7 +6,7 @@ import { FaCss3Alt, FaGithub, FaHtml5, FaLinkedin, FaNodeJs, FaReact, FaSass } f
 import { VscVscode } from "react-icons/vsc";
 import { BiLogoNetlify } from "react-icons/bi";
 import { MdEmail } from "react-icons/md";
-import { SiNextdotjs, SiTypescript, SiTailwindcss, SiRedux, SiMongodb, SiVite, SiGithub, SiJson,  SiBootstrap, SiExpress, SiPostman, SiVercel,SiSocketdotio    } from "react-icons/si";
+import { SiNextdotjs, SiTypescript, SiTailwindcss, SiRedux, SiMongodb, SiVite, SiGithub, SiJson, SiBootstrap, SiExpress, SiPostman, SiVercel, SiSocketdotio } from "react-icons/si";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -53,26 +53,26 @@ const NAV = [
 //   "GitHub", "JSON"
 // ];
 
- const SKILLS = [
+const SKILLS = [
   { name: "React", icon: <FaReact size={40} color="#61DBFB" />, category: "Frontend" },
   { name: "Next.js", icon: <SiNextdotjs size={40} />, category: "Frontend" },
   { name: "TypeScript", icon: <SiTypescript size={40} color="#3178C6" />, category: "Frontend" },
   { name: "Tailwind CSS", icon: <SiTailwindcss size={40} color="#38BDF8" />, category: "Frontend" },
   { name: "Redux", icon: <SiRedux size={40} color="#764ABC" />, category: "Frontend" },
-   { name: "Sass", icon: <FaSass size={40} color="#CC6699" />, category: "Frontend" },
+  { name: "Sass", icon: <FaSass size={40} color="#CC6699" />, category: "Frontend" },
   { name: "HTML5", icon: <FaHtml5 size={40} color="#E34F26" />, category: "Frontend" },
   { name: "CSS3", icon: <FaCss3Alt size={40} color="#1572B6" />, category: "Frontend" },
   { name: "Bootstrap", icon: <SiBootstrap size={40} color="#7952B3" />, category: "Frontend" },
   { name: "Node.js", icon: <FaNodeJs size={40} color="#3C873A" />, category: "Backend" },
   { name: "Mongodb", icon: <SiMongodb size={40} color="#3C873A" />, category: "Backend" },
   { name: "Express", icon: <SiExpress size={40} color="#3C873A" />, category: "Backend" },
-  { name: "Socket.io", icon: <SiSocketdotio  size={40} color="#000000" />, category: "Backend" },
+  { name: "Socket.io", icon: <SiSocketdotio size={40} color="#000000" />, category: "Backend" },
   { name: "Vite", icon: <SiVite size={40} color="#646CFF" />, category: "Tools" },
-  { name: "VSCode", icon:<VscVscode size={40} color="#007ACC" /> , category: "Tools" },
+  { name: "VSCode", icon: <VscVscode size={40} color="#007ACC" />, category: "Tools" },
   { name: "GitHub", icon: <SiGithub size={40} />, category: "Tools" },
-  { name: "Vercel", icon: <SiVercel  size={40} />, category: "Tools" },
-  { name: "Postman", icon: <SiPostman size={40} color="#FF6C37"  />, category: "Tools" },
-  { name: "Netlify", icon: <BiLogoNetlify  size={40} color="#FF6C37"  />, category: "Tools" },
+  { name: "Vercel", icon: <SiVercel size={40} />, category: "Tools" },
+  { name: "Postman", icon: <SiPostman size={40} color="#FF6C37" />, category: "Tools" },
+  { name: "Netlify", icon: <BiLogoNetlify size={40} color="#FF6C37" />, category: "Tools" },
   { name: "JSON", icon: <SiJson size={40} />, category: "Data" },
 ];
 
@@ -80,7 +80,7 @@ const NAV = [
 const PROJECTS = [
   {
     title: "Social Media",
-    tags: ["React","Redux", "Scss","Nodejs","Express","MongoDB"],
+    tags: ["React", "Redux", "Scss", "Nodejs", "Express", "MongoDB"],
     description:
       "Full-stack social media platform featuring real-time messaging, user profiles, content sharing, and interactive community engagement features.",
     link: "https://social-media-1-wsme.onrender.com",
@@ -88,16 +88,16 @@ const PROJECTS = [
   },
   {
     title: "CodesWear Web App",
-    tags: ["React", "Redux-Toolkit","Tailwind","Nodejs","Express","MongoDB"],
+    tags: ["React", "Redux-Toolkit", "Tailwind", "Nodejs", "Express", "MongoDB"],
     description:
       "Modern e-commerce clothing platform with secure payments, inventory management, user authentication, and responsive shopping cart functionality.",
     link: "https://codeswear-client.vercel.app",
     image: "https://ik.imagekit.io/awrhl9mfek/codeswear-image.png?updatedAt=1755600264750",
   },
-  
+
   {
     title: "Chating Web App",
-    tags: ["React", "Redux-Toolkit","Tailwind","Nodejs","Express","Socket.io","MongoDB"],
+    tags: ["React", "Redux-Toolkit", "Tailwind", "Nodejs", "Express", "Socket.io", "MongoDB"],
     description:
       "A real-time messaging web app enabling users to chat instantly with others. Implemented online/offline user status tracking.",
     link: "https://chat-app-frontend-phi-nine.vercel.app",
@@ -105,7 +105,7 @@ const PROJECTS = [
   },
   {
     title: "Portfolio Website",
-    tags: ["React", "tailwind","shadcn-ui"],
+    tags: ["React", "tailwind", "shadcn-ui"],
     description:
       "Responsive personal portfolio showcasing technical skills, project highlights, professional experience, and modern web development capabilities.",
     link: "https://safiportfolio.netlify.app",
@@ -113,7 +113,7 @@ const PROJECTS = [
   },
   {
     title: "Elib Book Store",
-    tags: ["React", "Tailwind","Redux-Toolkit", "TypeScript", "Nodejs","Express","MongoDB"],
+    tags: ["React", "Tailwind", "Redux-Toolkit", "TypeScript", "Nodejs", "Express", "MongoDB"],
     description:
       "Digital bookstore platform with search functionality, user reviews, secure checkout, reading recommendations, and comprehensive library management.",
     link: "https://github.com/raj9572/ebook-apis",
@@ -129,7 +129,7 @@ const PROJECTS = [
   },
   {
     title: "Todo App",
-    tags: ["React", "Tailwind", "Nodejs", "Express","MongoDB"],
+    tags: ["React", "Tailwind", "Nodejs", "Express", "MongoDB"],
     description:
       "Interactive task management application with CRUD operations, priority settings, deadline tracking, and intuitive user interface design.",
     link: "https://github.com/raj9572/todo_app_backend",
@@ -141,7 +141,7 @@ const EDUCATION = [
   {
     title: "B. Tech in Information Technology",
     org: "AKTU",
-    period: "2019 – 2023  Completed" ,
+    period: "2019 – 2023  Completed",
     details: ["Core CS fundamentals, full stack technologies, projects and training."],
   },
   {
@@ -188,7 +188,7 @@ const filters = ["All", "Frontend", "Backend", "Tools", "Data"];
 
 export default function PortfolioSite() {
 
- const [active, setActive] = useState("All");
+  const [active, setActive] = useState("All");
 
   const filteredSkills =
     active === "All"
@@ -197,7 +197,7 @@ export default function PortfolioSite() {
 
 
 
-  function handleContactSubmit(e){
+  function handleContactSubmit(e) {
     e.preventDefault()
     window.alert("You may contact me via email, and I’ll be happy to respond")
   }
@@ -231,7 +231,7 @@ export default function PortfolioSite() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
           <div className="grid md:grid-cols-2 gap-10 items-center">
             <motion.div variants={fade} initial="hidden" animate="show">
-              
+
               <h1 className="mt-5 text-4xl sm:text-6xl font-bold leading-tight tracking-tight text-sky-800">
                 Hello
               </h1>
@@ -239,21 +239,21 @@ export default function PortfolioSite() {
               <p className="text-muted-foreground">{PROFILE.title}</p>
               <div className="mt-6 flex flex-wrap gap-3">
                 <Button asChild className="cursor-pointer">
-                  <Link to="contact" smooth={true} duration={600} offset={-70} ><Send className="h-4 w-4 mr-2 "/>Contact Me</Link>
+                  <Link to="contact" smooth={true} duration={600} offset={-70} ><Send className="h-4 w-4 mr-2 " />Contact Me</Link>
                 </Button>
                 <Button asChild variant="outline" className="cursor-pointer">
-                  <Link to="projects" smooth={true} duration={600} offset={-70} ><ExternalLink className="h-4 w-4 mr-2 cursor-pointer"/>View Projects</Link>
+                  <Link to="projects" smooth={true} duration={600} offset={-70} ><ExternalLink className="h-4 w-4 mr-2 cursor-pointer" />View Projects</Link>
                 </Button>
               </div>
               <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-muted-foreground">
-                <span className="inline-flex items-center gap-1"><MapPin className="h-4 w-4"/>{PROFILE.location}</span>
-                <a href={`mailto:${PROFILE.email}`} className="inline-flex items-center gap-1 hover:opacity-80"><Mail className="h-4 w-4"/>{PROFILE.email}</a>
-                <a href={`tel:${PROFILE.phone}`} className="inline-flex items-center gap-1 hover:opacity-80"><Phone className="h-4 w-4"/>{PROFILE.phone}</a>
+                <span className="inline-flex items-center gap-1"><MapPin className="h-4 w-4" />{PROFILE.location}</span>
+                <a href={`mailto:${PROFILE.email}`} className="inline-flex items-center gap-1 hover:opacity-80"><Mail className="h-4 w-4" />{PROFILE.email}</a>
+                <a href={`tel:${PROFILE.phone}`} className="inline-flex items-center gap-1 hover:opacity-80"><Phone className="h-4 w-4" />{PROFILE.phone}</a>
               </div>
               <div className="mt-6 flex items-center gap-4">
-                <button ><a   aria-label="GitHub" href={PROFILE.links.github} target="_blank"> <FaGithub className="w-6 h-6 cursor-pointer"/> </a></button>
+                <button ><a aria-label="GitHub" href={PROFILE.links.github} target="_blank"> <FaGithub className="w-6 h-6 cursor-pointer" /> </a></button>
                 <button ><a aria-label="LinkedIn" href={PROFILE.links.linkedin} target="_blank"><FaLinkedin className="w-6 h-6 cursor-pointer" /></a></button>
-                <button ><a aria-label="Website" href={`mailto:${PROFILE.email}`} target="_blank"><MdEmail  className="h-7 w-7 cursor-pointer"/></a></button>
+                <button ><a aria-label="Website" href={`mailto:${PROFILE.email}`} target="_blank"><MdEmail className="h-7 w-7 cursor-pointer" /></a></button>
               </div>
             </motion.div>
             <motion.div variants={zoom} initial="hidden" animate="show" className="relative">
@@ -275,53 +275,52 @@ export default function PortfolioSite() {
           <Card className="col-span-2">
             <CardContent className="p-6">
               <p className="leading-relaxed text-[17px]">
-               Enthusiastic and self-motivated Full-Stack Developer with comprehensive expertise in HTML, CSS, JavaScript, React, Redux, Node.js, Express, and MongoDB. Strong collaborative mindset with proven ability to drive initiatives and deliver results in dynamic team environments.
+                Enthusiastic and self-motivated Full-Stack Developer with comprehensive expertise in HTML, CSS, JavaScript, React, Redux, Node.js, Express, and MongoDB. Strong collaborative mindset with proven ability to drive initiatives and deliver results in dynamic team environments.
               </p>
             </CardContent>
           </Card>
           <Card>
             <CardContent className="p-6 space-y-3">
-              <div className="flex items-center gap-2 text-sm"><MapPin className="h-4 w-4"/> {PROFILE.location}</div>
-              <div className="flex items-center gap-2 text-sm"><Mail className="h-4 w-4"/> {PROFILE.email}</div>
-              <div className="flex items-center gap-2 text-sm"><Phone className="h-4 w-4"/> {PROFILE.phone}</div>
-              <div className="flex items-center gap-2 text-sm"><FileText className="h-4 w-4"/> <a href={PROFILE.links.resume} download className="underline">Download Resume</a></div>
+              <div className="flex items-center gap-2 text-sm"><MapPin className="h-4 w-4" /> {PROFILE.location}</div>
+              <div className="flex items-center gap-2 text-sm"><Mail className="h-4 w-4" /> {PROFILE.email}</div>
+              <div className="flex items-center gap-2 text-sm"><Phone className="h-4 w-4" /> {PROFILE.phone}</div>
+              <div className="flex items-center gap-2 text-sm"><FileText className="h-4 w-4" /> <a href={PROFILE.links.resume} download className="underline">Download Resume</a></div>
             </CardContent>
           </Card>
         </div>
       </Section>
 
       {/* ====== SKILLS ====== */}
-       <Section id="skills" title="My Skills" >
+      <Section id="skills" title="My Skills" >
 
-      {/* Tabs */}
-      <div className="flex flex-wrap justify-center gap-3 mb-10">
-        {filters.map((f) => (
-          <button
-            key={f}
-            onClick={() => setActive(f)}
-            className={`px-4 py-1 text-sm rounded-full border transition ${
-              active === f ? "bg-blue-500 text-white" : "bg-gray-100"
-            }`}
-          >
-            {f}
-          </button>
-        ))}
-      </div>
+        {/* Tabs */}
+        <div className="flex flex-wrap justify-center gap-3 mb-10">
+          {filters.map((f) => (
+            <button
+              key={f}
+              onClick={() => setActive(f)}
+              className={`px-4 py-1 text-sm rounded-full border transition ${active === f ? "bg-blue-500 text-white" : "bg-gray-100"
+                }`}
+            >
+              {f}
+            </button>
+          ))}
+        </div>
 
-      {/* Skills Grid */}
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-6">
-        {filteredSkills.map((skill) => (
-          <motion.div
-            key={skill.name}
-            whileHover={{ scale: 1.05 }}
-            className="flex flex-col items-center p-4 border rounded-xl shadow hover:shadow-lg transition"
-          >
-            <div>{skill.icon}</div>
-            <p className="mt-2 text-sm font-medium">{skill.name}</p>
-          </motion.div>
-        ))}
-      </div>
-    </Section>
+        {/* Skills Grid */}
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6 gap-6">
+          {filteredSkills.map((skill) => (
+            <motion.div
+              key={skill.name}
+              whileHover={{ scale: 1.05 }}
+              className="flex flex-col items-center p-4 border rounded-xl shadow hover:shadow-lg transition"
+            >
+              <div>{skill.icon}</div>
+              <p className="mt-2 text-sm font-medium">{skill.name}</p>
+            </motion.div>
+          ))}
+        </div>
+      </Section>
 
       {/* ====== PROJECTS ====== */}
       <Section id="projects" title="Projects" subtitle="Selected work and experiments">
@@ -330,7 +329,7 @@ export default function PortfolioSite() {
             <motion.div key={p.title} variants={zoom} initial="hidden" whileInView="show" viewport={{ once: true }}>
               <Card className="overflow-hidden group">
                 <div className="aspect-video overflow-hidden">
-                  <img src={p.image} alt={p.title} className="h-full w-full object-cover group-hover:scale-105 transition"/>
+                  <img src={p.image} alt={p.title} className="h-full w-full object-cover group-hover:scale-105 transition" />
                 </div>
                 <CardContent className="p-6 space-y-3">
                   <div className="flex flex-wrap gap-2">
@@ -343,7 +342,7 @@ export default function PortfolioSite() {
                   <div>
                     <Button asChild variant="outline" size="sm">
                       <a href={p.link} target="_blank">
-                        <ExternalLink className="h-4 w-4 mr-2"/> View Code / Demo
+                        <ExternalLink className="h-4 w-4 mr-2" /> View Code / Demo
                       </a>
                     </Button>
                   </div>
@@ -359,12 +358,12 @@ export default function PortfolioSite() {
         <div className="relative border-l pl-6">
           {EDUCATION.map((e, i) => (
             <div key={e.title} className="mb-8 last:mb-0">
-              <div className="absolute -left-2.5 mt-1 h-5 w-5 rounded-full bg-sky-500" style={{ top: `${i*96}px` }} />
-              <h3 className="font-semibold flex items-center gap-2"><GraduationCap className="h-5 w-5"/>{e.title}</h3>
+              <div className="absolute -left-2.5 mt-1 h-5 w-5 rounded-full bg-sky-500" style={{ top: `${i * 96}px` }} />
+              <h3 className="font-semibold flex items-center gap-2"><GraduationCap className="h-5 w-5" />{e.title}</h3>
               <p className="text-sm text-muted-foreground">{e.org} • {e.period}</p>
               <ul className="mt-2 space-y-1 text-sm">
                 {e.details.map((d) => (
-                  <li key={d} className="flex items-start gap-2"><CheckCircle2 className="h-4 w-4 mt-0.5"/> {d}</li>
+                  <li key={d} className="flex items-start gap-2"><CheckCircle2 className="h-4 w-4 mt-0.5" /> {d}</li>
                 ))}
               </ul>
             </div>
@@ -380,8 +379,10 @@ export default function PortfolioSite() {
               <img
                 alt="GitHub stats"
                 className="w-full"
-                src={`https://github-readme-stats.vercel.app/api?username=${PROFILE.githubUsername}&show_icons=true&theme=default`}
+                src="https://github-readme-stats-g78szc5z2-raj9572s-projects.vercel.app/api?username=raj9572&show_icons=true&theme=default"
               />
+
+
             </CardContent>
           </Card>
           <Card>
@@ -389,7 +390,7 @@ export default function PortfolioSite() {
               <img
                 alt="Top languages"
                 className="w-full"
-                src={`https://github-readme-stats.vercel.app/api/top-langs/?username=${PROFILE.githubUsername}&layout=compact`}
+                src="https://github-readme-stats-g78szc5z2-raj9572s-projects.vercel.app/api/top-langs?username=raj9572&layout=compact"
               />
             </CardContent>
           </Card>
@@ -416,7 +417,7 @@ export default function PortfolioSite() {
               </div>
               <div className="md:col-span-2">
                 <Button onClick={handleContactSubmit} type="button" className="w-full cursor-pointer">
-                  <Send className="h-4 w-4 mr-2 "/> Send Message 
+                  <Send className="h-4 w-4 mr-2 " /> Send Message
                 </Button>
               </div>
             </form>
@@ -430,13 +431,13 @@ export default function PortfolioSite() {
           <div>© {new Date().getFullYear()} {PROFILE.name}. All rights reserved.</div>
           <div className="flex items-center gap-4">
             <a href={PROFILE.links.github} className="inline-flex items-center gap-1 hover:opacity-80">
-              <FaGithub className="w-4 h-4"/> GitHub
+              <FaGithub className="w-4 h-4" /> GitHub
             </a>
             <a href={PROFILE.links.linkedin} className="inline-flex  items-center gap-1 hover:opacity-80">
-              <FaLinkedin className="h-4 w-4 cursor-pointer"/> LinkedIn
+              <FaLinkedin className="h-4 w-4 cursor-pointer" /> LinkedIn
             </a>
             <a href={`mailto:${PROFILE.email}`} className="inline-flex items-center gap-1 hover:opacity-80">
-              <MdEmail  className="h-4 w-4 cursor-pointer"/> Email
+              <MdEmail className="h-4 w-4 cursor-pointer" /> Email
             </a>
           </div>
         </div>
